@@ -2,7 +2,7 @@
 
 **Data Science Master's student · Machine Learning · Generative AI · Statistics**
 
-MSc in Applied Mathematics and Statistics, Data Science track, at **Aix-Marseille University** (M1 2025–2026, M2 2026–2027).
+MSc in Applied Mathematics and Statistics, Data Science track, at **Aix-Marseille University** (M1 2025-2026, M2 2026-2027).
 Strong mathematical foundations (statistical inference, convex optimisation, MCMC, generative models) combined with hands-on development of AI applications that are evaluated rigorously and deployed (FastAPI, PostgreSQL, Docker, CI/CD, LLM agents, RAG).
 
 What runs through the projects below: **careful evaluation** (baselines, test sets frozen before the results, negative results reported as they are), automated tests, and reproduction of published research.
@@ -66,11 +66,11 @@ Unsupervised comparison on the Digits dataset with label-free metrics (trustwort
 
 ## Experience
 
-**Statistical Modeling Intern** · Caseg, Lomé (Togo) · July–August 2024
+**Statistical Modeling Intern** · Caseg, Lomé (Togo) · July to August 2024
 - Predictive modelling of inflation with neural networks (Keras)
 - Time-series analysis in R
 
-**Research Intern** · Institut de Mathématiques de Marseille (I2M), Aix-Marseille University · May–June 2026
+**Research Intern** · Institut de Mathématiques de Marseille (I2M), Aix-Marseille University · May to June 2026
 - MCMC and importance sampling for the MGIG distribution in high dimension (see project above)
 
 ---
