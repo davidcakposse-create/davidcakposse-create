@@ -12,6 +12,8 @@ What runs through the projects below: **careful evaluation** (baselines, test se
 ## Featured projects
 
 ### [TimeGrad: probabilistic time-series forecasting with diffusion models](https://github.com/davidcakposse-create/timegrad-probabilistic-forecasting)
+*M2 project, Aix-Marseille University · October 2026 to present (ongoing)*
+
 Reproduction in PyTorch of TimeGrad (Rasul et al., ICML 2021): an LSTM conditions a denoising diffusion model that generates the future of hundreds of correlated series.
 - Published results recovered: **CRPS-sum 0.047 on Traffic** (paper 0.044 ± 0.006) and **0.0068 on Exchange** (paper 0.006 ± 0.001).
 - GRU and LSTM cells written from scratch, Gaussian output heads, CRPS metrics matching GluonTS, 40 unit tests.
@@ -20,12 +22,16 @@ Reproduction in PyTorch of TimeGrad (Rasul et al., ICML 2021): an LSTM condition
 `PyTorch` `CUDA` `diffusion models` `RNN / LSTM / GRU` `GluonTS` `CRPS`
 
 ### [Marseille Data Analyst: LLM agent that writes and verifies pandas code](https://github.com/davidcakposse-create/marseille-data-analyst)
+*December 2026 · 2 days*
+
 Answers quantitative questions on 200,000 real-estate transactions (French open data DVF) without invented numbers: generated code runs in an isolated process, and five independent checks validate the result before it is shown.
 - Accuracy from **2/10 (LLM alone) to 8/10**, with no verified-but-wrong answer on the test set; compared against two baselines (accuracy, time, tokens).
 
 `LLM agents` `code generation` `Gemini API` `pandas` `Streamlit` `evaluation`
 
 ### Marseille RAG chatbot: local LLM, retrieval and SQL tools, deployed with CI/CD
+*M2 project, Aix-Marseille University · September to November 2026 (about 2 months)*
+
 Tourism chatbot combining retrieval-augmented generation (839 chunks, bge-m3 embeddings, pgvector) with five SQL tools called by a local LLM (Ollama, qwen2.5:3b).
 - FastAPI backend, Streamlit frontend, 4 Docker Compose services, automatic deployment to a cloud VM on every merge.
 - Pydantic validation and parameterised queries against SQL injection; **93 tests**, 15/15 end-to-end scenarios.
@@ -35,7 +41,9 @@ Tourism chatbot combining retrieval-augmented generation (839 chunks, bge-m3 emb
 `RAG` `Ollama` `FastAPI` `PostgreSQL / pgvector` `Docker` `CI/CD` `pytest`
 
 ### Campus Twin: verified LLM assistant for a university campus
-One-day hackathon: a tool-calling assistant that finds rooms, computes step-free walking routes (OpenStreetMap graph, Dijkstra) and reads the official timetable, with an independent checker that recomputes every fact of an answer.
+*Hackathon · December 2026 · 1 day*
+
+A tool-calling assistant that finds rooms, computes step-free walking routes (OpenStreetMap graph, Dijkstra) and reads the official timetable, with an independent checker that recomputes every fact of an answer.
 - 3D campus map, masking of personal names, **127 tests**; evaluation against three baselines on a frozen test set, including a negative result on the value of the verification loop.
 
 *Private repository: access on request, by [email](mailto:davidcakposse@gmail.com) or [LinkedIn](https://linkedin.com/in/davidcakposse96).*
@@ -43,6 +51,8 @@ One-day hackathon: a tool-calling assistant that finds rooms, computes step-free
 `tool calling` `guardrails` `Gemini API` `OpenStreetMap` `NetworkX` `Streamlit`
 
 ### Sampling the MGIG distribution in high dimension (research internship)
+*Institut de Mathématiques de Marseille (I2M) · May to June 2026 (2 months)*
+
 M1 research internship at the Institut de Mathématiques de Marseille (I2M): critical analysis of MCMC and importance-sampling methods for the Matrix Generalized Inverse Gaussian distribution on symmetric positive-definite matrices.
 - Methodological limits identified in the literature; explicit approximation of the mode through an algebraic Riccati equation; simulations with ESS and Kernel Stein Discrepancy.
 
@@ -51,6 +61,8 @@ M1 research internship at the Institut de Mathématiques de Marseille (I2M): cri
 `Bayesian statistics` `MCMC` `importance sampling` `R / R Markdown`
 
 ### Nonlinear dimensionality reduction: PCA, t-SNE, UMAP, Diffusion Maps
+*M1 research project (TER), Aix-Marseille University · January to April 2026 (4 months)*
+
 Unsupervised comparison on the Digits dataset with label-free metrics (trustworthiness 0.995 for t-SNE, silhouette 0.796 for UMAP); t-SNE and Diffusion Maps implemented from scratch.
 
 *Private repository: access on request, by [email](mailto:davidcakposse@gmail.com) or [LinkedIn](https://linkedin.com/in/davidcakposse96).*
