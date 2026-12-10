@@ -22,7 +22,7 @@ Reproduction in PyTorch of TimeGrad (Rasul et al., ICML 2021): an LSTM condition
 `PyTorch` `CUDA` `diffusion models` `RNN / LSTM / GRU` `GluonTS` `CRPS`
 
 ### [Marseille Data Analyst: LLM agent that writes and verifies pandas code](https://github.com/davidcakposse-create/marseille-data-analyst)
-*December 2026 · 2 days*
+*M2 course project, Aix-Marseille University · December 2026 · 2 days*
 
 Answers quantitative questions on 200,000 real-estate transactions (French open data DVF) without invented numbers: generated code runs in an isolated process, and five independent checks validate the result before it is shown.
 - Accuracy from **2/10 (LLM alone) to 8/10**, with no verified-but-wrong answer on the test set; compared against two baselines (accuracy, time, tokens).
@@ -91,14 +91,14 @@ Unsupervised comparison on the Digits dataset with label-free metrics (trustwort
 
 | Area | Tools and methods |
 |---|---|
-| Languages | Python (advanced), R, SQL, LaTeX, Java, C, VBA |
+| Languages | Python (advanced), R, SQL, LaTeX |
 | Data / ML | pandas, NumPy, SciPy, scikit-learn; trees, random forests, boosting, SVM; cross-validation, calibration, conformal prediction; PCA, t-SNE, UMAP, clustering |
-| Deep learning | PyTorch, Keras, TensorFlow, CUDA; RNN (GRU, LSTM), CNN (DnCNN, U-Net), VAE, diffusion models (DDPM, TimeGrad) |
+| Deep learning | PyTorch, Keras, CUDA; RNN (GRU, LSTM), CNN (DnCNN, U-Net), VAE, diffusion models (DDPM, TimeGrad) |
 | Time series | probabilistic forecasting, CRPS / CRPS-sum, GluonTS |
 | Statistics | inference, maximum likelihood, EM algorithm, missing data and multiple imputation, Bayesian statistics, MCMC, discrete-event simulation, queueing models |
 | Optimisation | convex optimisation, KKT conditions, duality, proximal algorithms, inverse problems |
 | Generative AI / LLM | Gemini API (tool calling, structured output), Ollama, Hugging Face, RAG, agents with independent verification, LLM evaluation (quality, latency, cost) |
-| Back end / MLOps | FastAPI, Pydantic, PostgreSQL, pgvector, Docker, Docker Compose, GitLab CI/CD, Linux cloud VM |
+| Back end / MLOps | FastAPI, Pydantic, PostgreSQL, pgvector, Docker, Docker Compose, GitLab CI/CD, GitHub Actions, Linux cloud VM |
 | Visualisation | Power BI, Matplotlib, Seaborn, Plotly, Streamlit |
 | Tools | Git, GitHub, GitLab, Jupyter, Jira, pytest |
 
