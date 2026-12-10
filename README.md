@@ -42,9 +42,11 @@ One-day hackathon: a tool-calling assistant that finds rooms, computes step-free
 
 `tool calling` `guardrails` `Gemini API` `OpenStreetMap` `NetworkX` `Streamlit`
 
-### [Sampling the MGIG distribution in high dimension (research internship)](https://github.com/davidcakposse-create/Simulation-MGIG)
+### Sampling the MGIG distribution in high dimension (research internship)
 M1 research internship at the Institut de Mathématiques de Marseille (I2M): critical analysis of MCMC and importance-sampling methods for the Matrix Generalized Inverse Gaussian distribution on symmetric positive-definite matrices.
 - Methodological limits identified in the literature; explicit approximation of the mode through an algebraic Riccati equation; simulations with ESS and Kernel Stein Discrepancy.
+
+*Private repository: code available on request.*
 
 `Bayesian statistics` `MCMC` `importance sampling` `R / R Markdown`
 
