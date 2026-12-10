@@ -30,7 +30,7 @@ Tourism chatbot combining retrieval-augmented generation (839 chunks, bge-m3 emb
 - FastAPI backend, Streamlit frontend, 4 Docker Compose services, automatic deployment to a cloud VM on every merge.
 - Pydantic validation and parameterised queries against SQL injection; **93 tests**, 15/15 end-to-end scenarios.
 
-*Private repository: code available on request.*
+🔒 *Private repository: access on request, by [email](mailto:davidcakposse@gmail.com) or [LinkedIn](https://linkedin.com/in/davidcakposse96).*
 
 `RAG` `Ollama` `FastAPI` `PostgreSQL / pgvector` `Docker` `CI/CD` `pytest`
 
@@ -38,7 +38,7 @@ Tourism chatbot combining retrieval-augmented generation (839 chunks, bge-m3 emb
 One-day hackathon: a tool-calling assistant that finds rooms, computes step-free walking routes (OpenStreetMap graph, Dijkstra) and reads the official timetable, with an independent checker that recomputes every fact of an answer.
 - 3D campus map, masking of personal names, **127 tests**; evaluation against three baselines on a frozen test set, including an honest negative result on the value of the verification loop.
 
-*Private repository: code available on request.*
+🔒 *Private repository: access on request, by [email](mailto:davidcakposse@gmail.com) or [LinkedIn](https://linkedin.com/in/davidcakposse96).*
 
 `tool calling` `guardrails` `Gemini API` `OpenStreetMap` `NetworkX` `Streamlit`
 
@@ -46,14 +46,14 @@ One-day hackathon: a tool-calling assistant that finds rooms, computes step-free
 M1 research internship at the Institut de Mathématiques de Marseille (I2M): critical analysis of MCMC and importance-sampling methods for the Matrix Generalized Inverse Gaussian distribution on symmetric positive-definite matrices.
 - Methodological limits identified in the literature; explicit approximation of the mode through an algebraic Riccati equation; simulations with ESS and Kernel Stein Discrepancy.
 
-*Private repository: code available on request.*
+🔒 *Private repository: access on request, by [email](mailto:davidcakposse@gmail.com) or [LinkedIn](https://linkedin.com/in/davidcakposse96).*
 
 `Bayesian statistics` `MCMC` `importance sampling` `R / R Markdown`
 
 ### Nonlinear dimensionality reduction: PCA, t-SNE, UMAP, Diffusion Maps
 Unsupervised comparison on the Digits dataset with label-free metrics (trustworthiness 0.995 for t-SNE, silhouette 0.796 for UMAP); t-SNE and Diffusion Maps implemented from scratch.
 
-*Private repository: code available on request.*
+🔒 *Private repository: access on request, by [email](mailto:davidcakposse@gmail.com) or [LinkedIn](https://linkedin.com/in/davidcakposse96).*
 
 `manifold learning` `scikit-learn` `unsupervised learning` `clustering`
 
