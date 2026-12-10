@@ -25,16 +25,20 @@ Answers quantitative questions on 200,000 real-estate transactions (French open 
 
 `LLM agents` `code generation` `Gemini API` `pandas` `Streamlit` `evaluation`
 
-### [Marseille RAG chatbot: local LLM, retrieval and SQL tools, deployed with CI/CD](https://github.com/davidcakposse-create/marseille-rag-chatbot)
+### Marseille RAG chatbot: local LLM, retrieval and SQL tools, deployed with CI/CD
 Tourism chatbot combining retrieval-augmented generation (839 chunks, bge-m3 embeddings, pgvector) with five SQL tools called by a local LLM (Ollama, qwen2.5:3b).
 - FastAPI backend, Streamlit frontend, 4 Docker Compose services, automatic deployment to a cloud VM on every merge.
 - Pydantic validation and parameterised queries against SQL injection; **93 tests**, 15/15 end-to-end scenarios.
 
+*Private repository: code available on request.*
+
 `RAG` `Ollama` `FastAPI` `PostgreSQL / pgvector` `Docker` `CI/CD` `pytest`
 
-### [Campus Twin: verified LLM assistant for a university campus](https://github.com/davidcakposse-create/campus-twin)
+### Campus Twin: verified LLM assistant for a university campus
 One-day hackathon: a tool-calling assistant that finds rooms, computes step-free walking routes (OpenStreetMap graph, Dijkstra) and reads the official timetable, with an independent checker that recomputes every fact of an answer.
 - 3D campus map, masking of personal names, **127 tests**; evaluation against three baselines on a frozen test set, including an honest negative result on the value of the verification loop.
+
+*Private repository: code available on request.*
 
 `tool calling` `guardrails` `Gemini API` `OpenStreetMap` `NetworkX` `Streamlit`
 
@@ -44,8 +48,10 @@ M1 research internship at the Institut de Mathématiques de Marseille (I2M): cri
 
 `Bayesian statistics` `MCMC` `importance sampling` `R / R Markdown`
 
-### [Nonlinear dimensionality reduction: PCA, t-SNE, UMAP, Diffusion Maps](https://github.com/davidcakposse-create/nonlinear-dimensionality-reduction)
+### Nonlinear dimensionality reduction: PCA, t-SNE, UMAP, Diffusion Maps
 Unsupervised comparison on the Digits dataset with label-free metrics (trustworthiness 0.995 for t-SNE, silhouette 0.796 for UMAP); t-SNE and Diffusion Maps implemented from scratch.
+
+*Private repository: code available on request.*
 
 `manifold learning` `scikit-learn` `unsupervised learning` `clustering`
 
